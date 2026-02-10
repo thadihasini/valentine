@@ -1,0 +1,53 @@
+body {
+  background: #0f172a;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  margin-top: 40px;
+}
+
+h1 span {
+  color: #22c55e;
+}
+
+.card {
+  background: white;
+  color: black;
+  width: 350px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.cute-img {
+  width: 400px;
+  margin-bottom: 15px;
+}
+
+.question {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 25px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.yes-button {
+  background: #ec4899;
+  color: white;
+}
+
+.no-button {
+  background: #e5e7eb;
+  margin-left: 10px;
+}
